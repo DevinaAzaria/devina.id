@@ -38,5 +38,15 @@
     "slug": "ai-acceleration-human-thought",
     "description": "Bagaimana AI memperpendek jarak antara informasi, hubungan, pola, model mental, dan pertanyaan baru—serta mengapa judgment menjadi semakin penting.",
     "href": "/journal/ai-acceleration-human-thought/"
+  },
+  {
+    "date": "2026-11-26",
+    "displayDate": "26 Nov 2026",
+    "type": "essay",
+    "category": "Essays",
+    "title": "Governance Debt: A Framework for Building Systems That Humans Can Still Control",
+    "slug": "governance-debt-framework",
+    "description": "Sebuah kerangka untuk mengenali saat capability tumbuh lebih cepat daripada understanding, control, auditability, security, dan human authority.",
+    "href": "/journal/governance-debt-framework/"
   }
 ]
