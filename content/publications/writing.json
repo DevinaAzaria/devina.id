@@ -48,5 +48,15 @@
     "slug": "governance-debt-framework",
     "description": "Sebuah kerangka untuk mengenali saat capability tumbuh lebih cepat daripada understanding, control, auditability, security, dan human authority.",
     "href": "/journal/governance-debt-framework/"
+  },
+  {
+    "date": "2026-12-10",
+    "displayDate": "10 Dec 2026",
+    "type": "article",
+    "category": "Articles & Explainers",
+    "title": "Rethinking Architecture in a Warming World",
+    "slug": "rethinking-architecture-in-a-warming-world",
+    "description": "Ketika desain bangunan menjadi solusi terhadap perubahan iklim: eksplorasi fisika bangunan, arsitektur bioklimatik, dan pendinginan pasif.",
+    "href": "/research-writing/articles-explainers/rethinking-architecture-in-a-warming-world/"
   }
 ]
