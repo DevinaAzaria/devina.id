@@ -30,6 +30,16 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Editorial embargo: do not serve an old article or redirect it to the archive.
+    // Remove this single-route guard only after explicit publication approval.
+    const normalizedPath = url.pathname.replace(/\/+$/, '').replace(/\/index\.html$/, '');
+    if (normalizedPath === '/research-writing/articles-explainers/rethinking-architecture-in-a-warming-world') {
+      return withSecurityHeaders(new Response(request.method === 'HEAD' ? null : 'Not Found', {
+        status: 404,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' },
+      }), url);
+    }
+
     const assetResponse = await env.ASSETS.fetch(request);
 
     if (
