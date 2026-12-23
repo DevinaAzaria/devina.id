@@ -43,3 +43,11 @@ This is a preventive layer, not a replacement for GitHub secret scanning, carefu
 3. Assess Git history and every live ref.
 4. Rewrite/purge history when necessary.
 5. Treat cached copies or forks as potentially persistent.
+
+## Issues, pull requests, and commit history
+
+Public repository discussions, closed issues, pull requests, commit messages, diffs, and workflow logs may remain publicly visible. Use public issues only for public-facing defects, feature requests, or collaboration suitable for publication.
+
+Keep internal planning, student portfolio curation checklists, research drafts, evaluation notes, production runbooks, and access or security incident details in a separate private repository. Review titles, descriptions, comments, attachments, branches, diffs, and logs before publishing. Closing an issue or editing/removing a file does not make its prior public content private.
+
+If personal or operational material must be moved, first preserve and verify a copy in an appropriately restricted location, then remove the public version and assess existing history, references, forks, and cached copies. Where credentials were exposed, revoke or rotate them and review access logs; do not rely solely on deletion.
