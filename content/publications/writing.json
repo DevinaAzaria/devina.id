@@ -48,5 +48,15 @@
     "slug": "governance-debt-framework",
     "description": "Sebuah kerangka untuk mengenali saat capability tumbuh lebih cepat daripada understanding, control, auditability, security, dan human authority.",
     "href": "/journal/governance-debt-framework/"
+  },
+  {
+    "date": "2026-12-26",
+    "displayDate": "26 Dec 2026",
+    "type": "essay",
+    "category": "Essays",
+    "title": "Human in Command",
+    "slug": "human-in-command",
+    "description": "Tentang perbedaan antara manusia yang sekadar berada di dalam loop dan manusia yang tetap memegang tujuan, batas, otoritas, dan hak menghentikan sistem.",
+    "href": "/journal/human-in-command/"
   }
 ]
